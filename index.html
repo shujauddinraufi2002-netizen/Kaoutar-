@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Kaoutar</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+    <!-- LOADING SCREEN --><div id="loader"><div class="loader-content">
+
+    <h1>🎂 Birthday Experience 🎂</h1>
+
+    <p>Loading a special surprise for Kaoutar...</p>
+
+</div>
+
+</div><!-- FLOATING HEARTS --><div id="hearts-container"></div>
+
+<div class="main-card">
+
+    <div id="page1" class="page">
+
+        <h1>🎂 Happy Birthday Experience 🎂</h1>
+
+        <p>
+            A Special Birthday Journey For Kaoutar
+        </p>
+
+        <button onclick="startJourney()">
+            Enter The Portal
+        </button>
+
+    </div>
+
+    <div id="page2" class="page hidden">
+
+        <h1>First Secret Gate ✨</h1>
+
+        <p>
+            Enter the first password
+        </p>
+
+        <button onclick="password1()">
+            Unlock
+        </button>
+
+    </div>
+
+    <div id="page3" class="page hidden">
+
+        <h1>Happy Birthday Kaoutar 💖</h1>
+
+        <div id="type1" class="typing-box"></div>
+
+        <button onclick="password2()">
+            Continue
+        </button>
+
+    </div>
+
+    <div id="page4" class="page hidden">
+
+        <h1>Special Wish 🌟</h1>
+
+        <div id="type2" class="typing-box"></div>
+
+        <button onclick="password3()">
+            Final Gate
+        </button>
+
+    </div>
+
+    <div id="page5" class="page hidden">
+
+        <h1>🎉 Happy Birthday Kaoutar 🎉</h1>
+        
+        <div id="countdownBox" ><h2></h2>
+
+<div id="countdown">
+    00 : 00 : 00
+</div>
+
+</div>
+
+        <div id="finalMessage" class="typing-box"></div>
+
+        <img src="photo.jpg" class="photo">
+        
+        
+        <div class="gallery"><img src="photo.jpg">
+
+<img src="photo2.jpg">
+
+
+</div>
+
+        <br><br>
+
+        <button onclick="openVideo()">
+            🎥 Watch Special Video
+        </button>
+
+    </div>
+
+</div>
+
+<div id="videoModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeVideo()">
+            ✖
+        </span>
+
+        <video controls width="100%">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <br><br>
+
+<button onclick="toggleMusic()">
+🎵 Play / Pause Music
+</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
